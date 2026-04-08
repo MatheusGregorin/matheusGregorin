@@ -33,23 +33,11 @@ Atuo no desenvolvimento de soluções robustas focadas em **mensageria, microsse
 
 | Área | Tecnologias |
 |-----|-------------|
-| **Backend** | PHP, Laravel, Python, Go |
+| **Backend** | PHP, Python, Go |
 | **Frontend** | React, JavaScript, HTML5, Css |
-| **Infra & DevOps** | Docker, Linux, GCP |
+| **Infra & DevOps** | Docker, Linux, Windows |
 | **Mensageria** | RabbitMQ, Kafka |
 | **Databases** | MySQL, MongoDB, Redis |
-
----
-
-# 📊 Estatísticas GitHub
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusGregorin&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusGregorin&layout=compact&theme=tokyonight"/>
-
-</div>
 
 ---
 
@@ -67,7 +55,7 @@ Atuo no desenvolvimento de soluções robustas focadas em **mensageria, microsse
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,py,django,go,docker,mysql,mongodb,postgres,redis,js,react,gcp,rabbitmq,git,linux,vscode,idea"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,py,django,go,docker,mysql,mongodb,postgres,redis,js,react,vue,nuxt,flutter,gcp,rabbitmq,git,linux,vscode,idea"/>
 
 </div>
 
