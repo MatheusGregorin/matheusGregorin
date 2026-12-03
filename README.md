@@ -25,8 +25,8 @@ Sou **Back-end Developer** apaixonado por arquitetura de software, integrações
 
 | Área | Tecnologias |
 | :--- | :--- |
-| **Backend** | PHP, Python, Go |
-| **Frontend** | React, JavaScript, HTML5, CSS3 |
+| **Backend** | PHP, Go |
+| **Frontend** | Vue, React, JavaScript, HTML5, CSS3 |
 | **Infra & DevOps** | Docker, Linux, Windows |
 | **Mensageria** | RabbitMQ, Kafka |
 | **Databases** | MySQL, PostgreSQL, MongoDB, Redis |
