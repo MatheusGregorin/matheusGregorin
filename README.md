@@ -1,108 +1,90 @@
-# Olá, eu sou o Matheus Gregorin! 👋
+# Olá, eu sou o Matheus Gregorin! <img src="https://raw.githubusercontent.com/KellyChiericato/KellyChiericato/master/hi.gif" width="30px" />
 
-<img src="https://raw.githubusercontent.com/KellyChiericato/KellyChiericato/master/hi.gif" width="30px">
-
-Sou **Back-end Developer** apaixonado por arquitetura de software, integrações e sistemas escaláveis.
-
-Atuo no desenvolvimento de soluções robustas focadas em **mensageria, microsserviços e integrações complexas**.
+Sou **Back-end Developer** apaixonado por arquitetura de software, integrações e sistemas escaláveis. Atuo no desenvolvimento de soluções robustas focadas em **mensageria, microsserviços e integrações complexas**.
 
 ---
 
-# 🚀 Sobre Mim
+## 🚀 Sobre Mim
 
-💻 **Back-end Developer desde 2022**
+- 💻 **Back-end Developer** desde 2022
+- 🎓 Graduado em **Análise e Desenvolvimento de Sistemas** — *SPTech School*
+- 🏗️ **Foco atual:** Arquiteturas distribuídas e mensageria de alta performance
 
-🎓 Graduado em **Análise e Desenvolvimento de Sistemas - SPTech School**
-
-🏗️ **Foco atual:** Arquiteturas distribuídas e mensageria de alta performance
-
-🧠 **Especialista em:**
+### 🧠 Especialista em:
 - Integrações via **APIs REST**
-- **Webhooks e sistemas orientados a eventos**
-- **Mensageria (RabbitMQ, Kafka)**
+- **Webhooks** e sistemas orientados a eventos
+- **Mensageria** (RabbitMQ, Kafka)
 - **Orquestração com Docker**
 - Integração entre sistemas heterogêneos
 
-📜 **Mantra**
-
-> "Código limpo e arquitetura bem pensada transformam sistemas comuns em legados robustos."
+> *"Código limpo e arquitetura bem pensada transformam sistemas comuns em legados robustos."*
 
 ---
 
-# 🧠 Especialidades Técnicas
+## 🧠 Especialidades Técnicas
 
 | Área | Tecnologias |
-|-----|-------------|
+| :--- | :--- |
 | **Backend** | PHP, Python, Go |
-| **Frontend** | React, JavaScript, HTML5, Css |
+| **Frontend** | React, JavaScript, HTML5, CSS3 |
 | **Infra & DevOps** | Docker, Linux, Windows |
 | **Mensageria** | RabbitMQ, Kafka |
-| **Databases** | MySQL, MongoDB, Redis |
+| **Databases** | MySQL, PostgreSQL, MongoDB, Redis |
 
 ---
 
-# 📈 Atividade no GitHub
+## 📈 Atividade no GitHub
 
 <div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusGregorin&theme=tokyonight"/>
-
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusGregorin&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 ---
 
-# 🛠️ Ferramentas de Trabalho
+## 🛠️ Ferramentas de Trabalho & Certificações
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,laravel,py,django,go,docker,mysql,mongodb,postgres,redis,js,react,vue,nuxt,flutter,gcp,rabbitmq,git,linux,vscode,idea"/>
-
-<img src="https://academy.claude.com/verify/c2ae558c9b8a388e228d7f62b292cb18"
-
+  <img src="https://skillicons.dev/icons?i=php,laravel,py,django,go,docker,mysql,mongodb,postgres,redis,js,react,vue,nuxt,flutter,gcp,rabbitmq,git,linux,vscode,idea" alt="Tech Stack" />
+  <br /><br />
+  <a href="https://academy.claude.com/verify/c2ae558c9b8a388e228d7f62b292cb18" target="_blank">
+    <img src="https://img.shields.io/badge/Claude_Academy-Verified_Credential-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Academy Verification" />
+  </a>
 </div>
 
+<!--
 ---
 
-// # 📊 Gráfico de Contribuição
+## 📊 Gráfico de Contribuição
 
-// <div align="center">
-
-// <img src="https://github-readme-activity-graph.vercel.app/graph?username=MatheusGregorin&theme=tokyo-night&area=true&hide_border=true"/>
-
-// </div>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MatheusGregorin&theme=tokyo-night&area=true&hide_border=true" alt="Gráfico de Contribuição" />
+</div>
+-->
 
 ---
 
-# 🌐 Conecte-se comigo
+## 🌐 Conecte-se comigo
 
 <div align="left">
-
-<a href="https://www.linkedin.com/in/matheus-gregorin-22b496197" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/MatheusGregorin" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:matheus@exemplo.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+  <a href="https://www.linkedin.com/in/matheus-gregorin-22b496197" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/MatheusGregorin" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:matheus@exemplo.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
 
 ---
 
 <div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Engenharia%20de%20software%20%C3%A9%20a%20arte%20de%20gerenciar%20a%20complexidade."/>
-
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Engenharia%20de%20software%20%C3%A9%20a%20arte%20de%20gerenciar%20a%20complexidade." alt="Quote" />
 </div>
 
 ---
 
 <p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=MatheusGregorin&color=blue&style=flat-square&label=VISITAS+NO+PERFIL"/>
-
+  <img src="https://komarev.com/ghpvc/?username=MatheusGregorin&color=blue&style=flat-square&label=VISITAS+NO+PERFIL" alt="Visitas no perfil" />
 </p>
