@@ -57,17 +57,19 @@ Atuo no desenvolvimento de soluções robustas focadas em **mensageria, microsse
 
 <img src="https://skillicons.dev/icons?i=php,laravel,py,django,go,docker,mysql,mongodb,postgres,redis,js,react,vue,nuxt,flutter,gcp,rabbitmq,git,linux,vscode,idea"/>
 
+<img src="https://academy.claude.com/verify/c2ae558c9b8a388e228d7f62b292cb18"
+
 </div>
 
 ---
 
-# 📊 Gráfico de Contribuição
+// # 📊 Gráfico de Contribuição
 
-<div align="center">
+// <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MatheusGregorin&theme=tokyo-night&area=true&hide_border=true"/>
+// <img src="https://github-readme-activity-graph.vercel.app/graph?username=MatheusGregorin&theme=tokyo-night&area=true&hide_border=true"/>
 
-</div>
+// </div>
 
 ---
 
