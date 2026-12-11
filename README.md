@@ -49,9 +49,8 @@ Sou **Back-end Developer** apaixonado por arquitetura de software, integrações
   <a href="https://academy.claude.com/verify/c2ae558c9b8a388e228d7f62b292cb18" target="_blank">
     <img src="https://img.shields.io/badge/Claude_Academy-Verified_Credential-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Academy Verification" />
   </a>
-  <a href="https://www.skills.google/public_profiles/e58876bb-d084-4d37-a4a1-2e702c835843/badges/30273832?locale=pt_BR" target="_blank">
-    <img src="https://www.skills.google/public_profiles/e58876bb-d084-4d37-a4a1-2e702c835843/badges/30273832?locale=pt_BR" alt="GCP IA" />
-  </a>
+  <br>
+  [![Google Cloud Skill Badge](https://img.shields.io/badge/Google_Cloud-Skill_Badge-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://www.skills.google/public_profiles/e58876bb-d084-4d37-a4a1-2e702c835843/badges/30273832?locale=pt_BR)
 </div>
 
 <!--
