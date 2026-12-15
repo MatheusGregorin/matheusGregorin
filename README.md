@@ -44,7 +44,7 @@ Sou **Back-end Developer** apaixonado por arquitetura de software, integrações
 ## 🛠️ Ferramentas de Trabalho & Certificações
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,go,docker,mysql,mongodb,postgres,redis,js,vue,nuxt,gcp,rabbitmq,git,linux,bash,bootstrap,git,github,ai,md,obsidian" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,go,docker,mysql,mongodb,postgres,redis,js,vue,nuxt,gcp,rabbitmq,git,linux,bash,bootstrap,ubunto,github,ai,md,obsidian" alt="Tech Stack" />
   <br /><br />
   <a href="https://academy.claude.com/verify/c2ae558c9b8a388e228d7f62b292cb18" target="_blank">
     <img src="https://img.shields.io/badge/Claude_Academy-Verified_Credential-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Academy Verification" />
